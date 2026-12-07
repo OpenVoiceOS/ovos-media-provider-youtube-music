@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.1a4](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a4) (2026-12-07)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a3...0.0.1a4)
+
+**Merged pull requests:**
+
+- fix: allow ovos-plugin-manager 3 [\#4](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/pull/4) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.0.1a3](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a3) (2026-08-13)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a2...0.0.1a3)
+
 ## [0.0.1a2](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a2) (2026-08-02)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/d55434b10f3a5b5544000db7c55a4fe5328fa723...0.0.1a2)
