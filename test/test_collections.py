@@ -78,3 +78,19 @@ def test_the_service_alone_searches_nothing():
 def test_only_music_requests():
     assert ask("zz top", medium=MediaType.RADIO) == []
     assert ask("zz top", medium=MediaType.GENERIC)
+
+
+def test_a_cover_has_800_pixels():
+    song = {"resultType": "song", "title": "Tush", "videoId": "x", "artists": [{"name": "ZZ Top"}]}
+    for url, large in [
+        ("https://yt3.googleusercontent.com/abc=w120-h120-l90-rj",
+         "https://yt3.googleusercontent.com/abc=w800-h800-l90-rj"),
+        # these addresses are signed for one size
+        ("https://i.ytimg.com/vi/x/hqdefault.jpg?sqp=a&rs=b",) * 2,
+    ]:
+        found = [{**song, "thumbnails": [{"url": url}]}]
+        with patch("tutubo.ytmus._get_ytmus") as client:
+            client.return_value.search.side_effect = \
+                lambda query, filter=None: found if filter == "songs" else []
+            releases = YouTubeMusicMediaProvider().search(Signals(title="tush"), lang="en-US")
+        assert [r.image for r in releases] == [large]

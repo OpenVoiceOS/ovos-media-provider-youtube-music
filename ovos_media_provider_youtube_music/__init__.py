@@ -14,6 +14,7 @@ objects via tutubo's ``mediavocab_bridge`` (``music_track_to_work`` /
 An artist, an album and a playlist have no stream of their own, so a request that
 names one gets a ``Release`` for each of its tracks.
 """
+import re
 from concurrent.futures import ThreadPoolExecutor
 from os.path import dirname, join
 from typing import ClassVar, List, Optional, Set
@@ -43,6 +44,13 @@ def _confidence(query: str, title: str, artist: str = "") -> float:
         score = max(score, fuzzy_match(query, f"{title} {artist}",
                                        strategy=MatchStrategy.TOKEN_SORT_RATIO))
     return score
+
+
+def _large_image(url: str) -> str:
+    """A cover of 800 pixels instead of 120: Google serves the size that the url names."""
+    if "googleusercontent.com/" not in url:
+        return url
+    return re.sub(r"=w\d+-h\d+", "=w800-h800", url)
 
 
 class YouTubeMusicMediaProvider(MediaProvider):
@@ -120,6 +128,7 @@ class YouTubeMusicMediaProvider(MediaProvider):
                     try:
                         release = music_track_to_release(track, music_track_to_work(track))
                         release.match_confidence = score
+                        release.image = _large_image(release.image)
                         releases.append(release)
                     except Exception:
                         LOG.exception("Failed to convert YouTube Music result to Release")
