@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a7](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a7) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a6...0.0.1a7)
+
+**Merged pull requests:**
+
+- feat: play the artist, the album or the playlist that the request names [\#8](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/pull/8) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a6](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a6) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a5...0.0.1a6)
