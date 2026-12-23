@@ -2,6 +2,7 @@
 from unittest.mock import MagicMock, patch
 
 from mediavocab import MediaType, Release, Signals, Work
+from tutubo.ytmus import MusicTrack
 
 from ovos_media_provider_youtube_music import YouTubeMusicMediaProvider
 
@@ -28,7 +29,7 @@ def test_search_wires_to_tutubo_bridge():
     through the bridge into a mediavocab.Release."""
     provider = YouTubeMusicMediaProvider()
 
-    track = MagicMock()
+    track = MusicTrack({"title": "Paranoid"})
     fake_work = Work(title="Paranoid", media_type=MediaType.MUSIC)
 
     fake_search = MagicMock()
@@ -62,8 +63,8 @@ def test_search_wires_to_tutubo_bridge():
 def test_search_swallows_per_item_errors():
     provider = YouTubeMusicMediaProvider()
 
-    bad = MagicMock()
-    good = MagicMock()
+    bad = MusicTrack({})
+    good = MusicTrack({})
 
     fake_search = MagicMock()
     fake_search.iterate_tracks.return_value = iter([bad, good])
