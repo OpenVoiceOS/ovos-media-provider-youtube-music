@@ -17,6 +17,15 @@ tutubo's `mediavocab_bridge`.
 pip install ovos-media-provider-youtube-music
 ```
 
+## Results
+
+A search returns songs. When the request names an artist, an album or a playlist, it
+also returns the tracks of the first one, because these have no stream of their own.
+`match_confidence` says how well the request matches the name.
+
+The name of the service is not a part of the search: "Queen on YouTube Music" searches
+"Queen on". The words are in `locale/`.
+
 ## Routing
 
 | Axis | Value |

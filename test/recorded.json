@@ -1,0 +1,1591 @@
+{
+ "search": {
+  "zz top|None": [
+   {
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "resultType": "artist"
+   }
+  ],
+  "zz top|songs": [
+   {
+    "title": "Goin' So Good",
+    "videoId": "YPMQdUNrZDA",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "album": {
+     "name": "Mescalero",
+     "id": "MPREb_oI9LceCXEAb"
+    },
+    "duration": "5:35",
+    "duration_seconds": 335,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Gimme All Your Lovin'",
+    "videoId": "tMhZizgTnj0",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "album": {
+     "name": "Eliminator",
+     "id": "MPREb_EcyTH81gWsU"
+    },
+    "duration": "4:02",
+    "duration_seconds": 242,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Sharp Dressed Man (2008 Remaster)",
+    "videoId": "PAyOcwZggnA",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "album": {
+     "name": "Eliminator",
+     "id": "MPREb_EcyTH81gWsU"
+    },
+    "duration": "4:19",
+    "duration_seconds": 259,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "La Grange (2005 Remaster)",
+    "videoId": "bSt4myecN_c",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "album": {
+     "name": "Tres Hombres (Expanded 2006 Remaster)",
+     "id": "MPREb_LIT4m1rWhhF"
+    },
+    "duration": "3:51",
+    "duration_seconds": 231,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Heard It on the X (2005 Remaster)",
+    "videoId": "K5_P9tTWzD8",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "album": {
+     "name": "Fandango! (Expanded 2006 Remaster)",
+     "id": "MPREb_IuFBNKuhYjh"
+    },
+    "duration": "2:25",
+    "duration_seconds": 145,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   }
+  ],
+  "zz top|artists": [
+   {
+    "resultType": "artist",
+    "artist": "ZZ Top",
+    "browseId": "UC_Us2Zqt4ovGtdXKmws60mw"
+   }
+  ],
+  "zz top|albums": [
+   {
+    "title": "ZZ Top's Greatest Hits",
+    "artists": [
+     {
+      "name": "ZZ Top",
+      "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+     }
+    ],
+    "duration": null,
+    "isExplicit": false,
+    "resultType": "album",
+    "browseId": "MPREb_ycof0av1SIU",
+    "playlistId": "OLAK5uy_nXZi-j3Jou0TphM6dDGMpcjjXwvCktqDc",
+    "type": "Album",
+    "year": "1992"
+   }
+  ],
+  "zz top|playlists": [
+   {
+    "title": "ZZ T.O.P. ON THE BEST 👌 OF THE BEST 👌 👍 😍 🥰 ☺️ 💖",
+    "resultType": "playlist",
+    "browseId": "VLPLeAXIuSf7FVw"
+   }
+  ],
+  "the dark side of the moon|None": [
+   {
+    "title": "The Dark Side of the Moon",
+    "videoId": null,
+    "artists": [
+     {
+      "name": "Pink Floyd",
+      "id": "UCO6LS_5W7vqG9mALDNzSFug"
+     }
+    ],
+    "videoType": null,
+    "resultType": "album",
+    "browseId": "MPREb_nHbCAGX6uUL",
+    "playlistId": "OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240",
+    "year": "1973"
+   }
+  ],
+  "the dark side of the moon|songs": [
+   {
+    "title": "The Dark Side of the Moon",
+    "videoId": "3_x06jDbXR0",
+    "artists": [
+     {
+      "name": "Sotra Brass",
+      "id": null
+     }
+    ],
+    "album": {
+     "name": "Nm Brass 2017 - 5 Divisjon",
+     "id": "MPREb_oBZKKoMlR1t"
+    },
+    "duration": "10:57",
+    "duration_seconds": 657,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Dark Side of the Moon",
+    "videoId": "wmhz-_OjCWs",
+    "artists": [
+     {
+      "name": "Lest",
+      "id": null
+     }
+    ],
+    "album": {
+     "name": "HLRecords Vol.4 LUMINA",
+     "id": "MPREb_6UpWt5OevMN"
+    },
+    "duration": "3:28",
+    "duration_seconds": 208,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Dark Side of the Moon",
+    "videoId": "dNcFZ_PBjhA",
+    "artists": [
+     {
+      "name": "The Sacred Wild",
+      "id": null
+     }
+    ],
+    "album": {
+     "name": "Dark Side of the Moon",
+     "id": "MPREb_5j0zf76TmK6"
+    },
+    "duration": "4:23",
+    "duration_seconds": 263,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Dark Side of the Moon",
+    "videoId": "OJY8_vaPPXo",
+    "artists": [
+     {
+      "name": "Christophe Julien",
+      "id": "UC8UUskQ_AaOnb9DMvdrZkxQ"
+     }
+    ],
+    "album": {
+     "name": "Le jeu",
+     "id": "MPREb_UoNUucCCZER"
+    },
+    "duration": "2:04",
+    "duration_seconds": 124,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Dark Side of the Moon",
+    "videoId": "uthwzUBRrX4",
+    "artists": [
+     {
+      "name": "le Shuuk",
+      "id": "UC6WXaX3WM6bo0yeCwke-uzw"
+     }
+    ],
+    "album": {
+     "name": "Dark Side of the Moon",
+     "id": "MPREb_1VDzQwe7CP9"
+    },
+    "duration": "2:46",
+    "duration_seconds": 166,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   }
+  ],
+  "the dark side of the moon|artists": [
+   {
+    "resultType": "artist",
+    "artist": "The Dark Side of the Moon",
+    "browseId": "UC6mO4u6h9ijAZU854KREiaA"
+   }
+  ],
+  "the dark side of the moon|albums": [
+   {
+    "title": "The Dark Side of the Moon",
+    "artists": [
+     {
+      "name": "Pink Floyd",
+      "id": "UCO6LS_5W7vqG9mALDNzSFug"
+     }
+    ],
+    "duration": null,
+    "isExplicit": true,
+    "resultType": "album",
+    "browseId": "MPREb_nHbCAGX6uUL",
+    "playlistId": "OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240",
+    "type": "Album",
+    "year": "1973"
+   }
+  ],
+  "the dark side of the moon|playlists": [
+   {
+    "title": "The Dark Side of The Moon 8D",
+    "resultType": "playlist",
+    "browseId": "VLPLetK4t_RHz7SRc_vw0hFUIm3vCAJGno06"
+   }
+  ],
+  "bohemian rhapsody by queen|None": [
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "fJ9rUzIMcZQ",
+    "artists": [
+     {
+      "name": "Queen",
+      "id": "UCEPMVbUzImPl4p8k4LkGevA"
+     }
+    ],
+    "duration": "6:00",
+    "duration_seconds": 360,
+    "videoType": "MUSIC_VIDEO_TYPE_OMV",
+    "resultType": "video"
+   }
+  ],
+  "bohemian rhapsody by queen|songs": [
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "BSTsnWoslP4",
+    "artists": [
+     {
+      "name": "Queen",
+      "id": "UCEPMVbUzImPl4p8k4LkGevA"
+     }
+    ],
+    "album": {
+     "name": "A Night At The Opera",
+     "id": "MPREb_eEpQf8QskKl"
+    },
+    "duration": "5:55",
+    "duration_seconds": 355,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "EAsBxtuXH2c",
+    "artists": [
+     {
+      "name": "Angela",
+      "id": "UCqxx-tn8i98bukNHIhTDFNQ"
+     }
+    ],
+    "album": {
+     "name": "Angela Sings Queen",
+     "id": "MPREb_SRKN7pG4Mfo"
+    },
+    "duration": "2:27",
+    "duration_seconds": 147,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "qomeLiGQ67w",
+    "artists": [
+     {
+      "name": "Covers by David fils de Momone",
+      "id": "UC3c9J1MjvxXZUsTsFntzBdg"
+     }
+    ],
+    "album": {
+     "name": "Bohemian Rhapsody",
+     "id": "MPREb_kMQISpBPa7v"
+    },
+    "duration": "5:54",
+    "duration_seconds": 354,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "k1BVq7A8X8Y",
+    "artists": [
+     {
+      "name": "Queen",
+      "id": null
+     }
+    ],
+    "album": {
+     "name": "Bohemian Rhapsody",
+     "id": "MPREb_jP5TfcoXWDL"
+    },
+    "duration": "3:39",
+    "duration_seconds": 219,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Bohemian Rhapsody",
+    "videoId": "ozJwIWv7Re8",
+    "artists": [
+     {
+      "name": "The Royal Philharmonic Orchestra",
+      "id": "UCfhh98CmKOImKUiTs-vGWoA"
+     }
+    ],
+    "album": {
+     "name": "The Royal Philharmonic Orchestra Plays Queen Classic",
+     "id": "MPREb_N5haWld83wb"
+    },
+    "duration": "6:17",
+    "duration_seconds": 377,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   }
+  ],
+  "bohemian rhapsody by queen|artists": [
+   {
+    "resultType": "artist",
+    "artist": "Queen",
+    "browseId": "UCEPMVbUzImPl4p8k4LkGevA"
+   }
+  ],
+  "bohemian rhapsody by queen|albums": [
+   {
+    "title": "Bohemian Rhapsody (The Original Soundtrack)",
+    "artists": [
+     {
+      "name": "Queen",
+      "id": "UCEPMVbUzImPl4p8k4LkGevA"
+     }
+    ],
+    "duration": null,
+    "isExplicit": false,
+    "resultType": "album",
+    "browseId": "MPREb_m2xZZHGzRl1",
+    "playlistId": "OLAK5uy_lWf7F4fh37-ucCYD_pqHeZxnupVtKSAVU",
+    "type": "Album",
+    "year": "2018"
+   }
+  ],
+  "bohemian rhapsody by queen|playlists": [
+   {
+    "title": "Queen bohemian rhapsody Vídeo oficial",
+    "resultType": "playlist",
+    "browseId": "VLPLdexVcr4nAB5pAead1PwAaUXDJXWpZMCV"
+   }
+  ],
+  "frank sinatra on|None": [
+   {
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "resultType": "artist"
+   }
+  ],
+  "frank sinatra on|songs": [
+   {
+    "title": "It Was A Very Good Year (2008 Remastered)",
+    "videoId": "TeDfgUvyKHk",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "album": {
+     "name": "Nothing But The Best (2008 Remastered)",
+     "id": "MPREb_5tfZLfoluiN"
+    },
+    "duration": "4:27",
+    "duration_seconds": 267,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "East Of The Sun",
+    "videoId": "1CvZqCNyEBc",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "album": {
+     "name": "I Remember Tommy",
+     "id": "MPREb_jqmnC4MEY4G"
+    },
+    "duration": "3:24",
+    "duration_seconds": 204,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Love's Been Good To Me",
+    "videoId": "6WvQxY0txWU",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "album": {
+     "name": "A Man Alone: The Words And Music Of McKuen",
+     "id": "MPREb_AtTPmkhg2xZ"
+    },
+    "duration": "3:25",
+    "duration_seconds": 205,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Go Tell It On The Mountain (feat. Bing Crosby & Fred Waring and His Pennsylvanians)",
+    "videoId": "WwaR7QKKj_U",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "album": {
+     "name": "The Christmas Collection",
+     "id": "MPREb_sSJZrr8vKjk"
+    },
+    "duration": "3:27",
+    "duration_seconds": 207,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "New York, New York",
+    "videoId": "NogjmRMj_co",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     },
+     {
+      "name": "Tony Bennett",
+      "id": "UCQgu2j5deAy_cJfByew18qg"
+     }
+    ],
+    "album": {
+     "name": "Duets (20th Anniversary Deluxe Edition)",
+     "id": "MPREb_QYnxWBIz1v5"
+    },
+    "duration": "3:31",
+    "duration_seconds": 211,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   }
+  ],
+  "frank sinatra on|artists": [
+   {
+    "resultType": "artist",
+    "artist": "Frank Sinatra",
+    "browseId": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+   }
+  ],
+  "frank sinatra on|albums": [
+   {
+    "title": "Best of Frank Sinatra",
+    "artists": [
+     {
+      "name": "Frank Sinatra",
+      "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+     }
+    ],
+    "duration": null,
+    "isExplicit": false,
+    "resultType": "album",
+    "browseId": "MPREb_opHDfG4KhrG",
+    "playlistId": "OLAK5uy_lmw1R93YWmBltjP8gZcn26zFNw7_tDrwE",
+    "type": "Album",
+    "year": "2014"
+   }
+  ],
+  "frank sinatra on|playlists": [
+   {
+    "title": "Frank Sinatra (Greatest Hits)",
+    "resultType": "playlist",
+    "browseId": "VLPLr60eSXgY4_D6ok6qz6ygpyr-VsmgEQIM"
+   }
+  ],
+  "secret agent|None": [
+   {
+    "title": "Secret Agent",
+    "videoId": "xRL9Dhwslwk",
+    "artists": [
+     {
+      "name": "Dmitriy Sevostyanov",
+      "id": "UCk8tB6Qwo21DAYU5fiTVg2w"
+     }
+    ],
+    "duration": "2:19",
+    "duration_seconds": 139,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "resultType": "song"
+   }
+  ],
+  "secret agent|songs": [
+   {
+    "title": "Secret Agent Man (Live)",
+    "videoId": "nYWoZNRl_Hw",
+    "artists": [
+     {
+      "name": "Agents",
+      "id": "UC1UJRXEj5rx9zGfEvyRKHGw"
+     },
+     {
+      "name": "Vesa Haaja",
+      "id": "UCAH0bFOJlAfuwzFvriUE1lQ"
+     }
+    ],
+    "album": {
+     "name": "On Stage - In Studio",
+     "id": "MPREb_jAB9Whh2tCz"
+    },
+    "duration": "3:16",
+    "duration_seconds": 196,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Secret Agent",
+    "videoId": "nDmY4ZIsR8U",
+    "artists": [
+     {
+      "name": "IAMDOOMED",
+      "id": "UCrlSL7LFmkCMMvcvhYc8Pfg"
+     }
+    ],
+    "album": {
+     "name": "Secret Agent / Undercover",
+     "id": "MPREb_hVBrFQQ3T3h"
+    },
+    "duration": "4:29",
+    "duration_seconds": 269,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Secret Agent Man (From \"Secret Agent\" CBS TV Show)",
+    "videoId": "RIsgWYVXIcA",
+    "artists": [
+     {
+      "name": "Johnny Rivers",
+      "id": "UChpRIj-J7cp9AcEq8a0xyog"
+     }
+    ],
+    "album": {
+     "name": "Bowfinger (Music From The Motion Picture)",
+     "id": "MPREb_0ARWSs9CBqD"
+    },
+    "duration": "3:08",
+    "duration_seconds": 188,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Secret Agent",
+    "videoId": "qkRr1-yBV3Q",
+    "artists": [
+     {
+      "name": "Odd Chap",
+      "id": "UCRdLnoEOYUAra75PlBov5SQ"
+     }
+    ],
+    "album": {
+     "name": "Just a Bit Odd",
+     "id": "MPREb_KzUpb13DhWL"
+    },
+    "duration": "4:40",
+    "duration_seconds": 280,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   },
+   {
+    "title": "Secret Agent (2022 Remaster)",
+    "videoId": "PTiG6YOkyxs",
+    "artists": [
+     {
+      "name": "Tony Allen",
+      "id": "UC1VX0nx_tVnJ8K2ra_Bj28Q"
+     }
+    ],
+    "album": {
+     "name": "Secret Agent (2022 Remaster)",
+     "id": "MPREb_BK7BqiAlLyu"
+    },
+    "duration": "5:19",
+    "duration_seconds": 319,
+    "videoType": "MUSIC_VIDEO_TYPE_ATV",
+    "isExplicit": false,
+    "resultType": "song",
+    "year": null
+   }
+  ],
+  "secret agent|artists": [
+   {
+    "resultType": "artist",
+    "artist": "Secret Agent Bill",
+    "browseId": "UCpxkPZ0D8PDeUE8Z7dz7mAg"
+   }
+  ],
+  "secret agent|albums": [
+   {
+    "title": "Secret Agent",
+    "artists": [
+     {
+      "name": "Chick Corea",
+      "id": "UC7Syqiz3THx07IfHPlgroRA"
+     }
+    ],
+    "duration": null,
+    "isExplicit": false,
+    "resultType": "album",
+    "browseId": "MPREb_5bpYorayngJ",
+    "playlistId": "OLAK5uy_m-PIcGbFDwtFe3Ufi7FMn3B7-2_KgT_2E",
+    "type": "Album",
+    "year": "1978"
+   }
+  ],
+  "secret agent|playlists": [
+   {
+    "title": "Secret Agent Clank Music",
+    "resultType": "playlist",
+    "browseId": "VLPLVe11HPR5F0mE_VmU-CI4kgB9RMpY2tTC"
+   }
+  ]
+ },
+ "get_artist": {
+  "UC_Us2Zqt4ovGtdXKmws60mw": {
+   "name": "ZZ Top",
+   "songs": {
+    "results": [
+     {
+      "title": "Sharp Dressed Man (2008 Remaster)",
+      "videoId": "PAyOcwZggnA",
+      "artists": [
+       {
+        "name": "ZZ Top",
+        "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+       }
+      ],
+      "album": {
+       "name": "Eliminator",
+       "id": "MPREb_EcyTH81gWsU"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "La Grange (2005 Remaster)",
+      "videoId": "bSt4myecN_c",
+      "artists": [
+       {
+        "name": "ZZ Top",
+        "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+       }
+      ],
+      "album": {
+       "name": "Tres Hombres (Expanded 2006 Remaster)",
+       "id": "MPREb_LIT4m1rWhhF"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Gimme All Your Lovin'",
+      "videoId": "tMhZizgTnj0",
+      "artists": [
+       {
+        "name": "ZZ Top",
+        "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+       }
+      ],
+      "album": {
+       "name": "Eliminator",
+       "id": "MPREb_EcyTH81gWsU"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     }
+    ]
+   }
+  },
+  "UC6mO4u6h9ijAZU854KREiaA": {
+   "name": "The Dark Side of the Moon",
+   "songs": {
+    "results": [
+     {
+      "title": "The Gates of Time",
+      "videoId": "K-nuEv4rjNQ",
+      "artists": [
+       {
+        "name": "The Dark Side of the Moon",
+        "id": "UC6mO4u6h9ijAZU854KREiaA"
+       }
+      ],
+      "album": {
+       "name": "Metamorphosis",
+       "id": "MPREb_n5Lbp8ptNw6"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Legends Never Die",
+      "videoId": "DrOnBoIb9ig",
+      "artists": [
+       {
+        "name": "The Dark Side of the Moon",
+        "id": "UC6mO4u6h9ijAZU854KREiaA"
+       }
+      ],
+      "album": {
+       "name": "Metamorphosis",
+       "id": "MPREb_n5Lbp8ptNw6"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "First Light (feat. Rusanda Panfili)",
+      "videoId": "5N5M9f6hCqQ",
+      "artists": [
+       {
+        "name": "The Dark Side of the Moon",
+        "id": "UC6mO4u6h9ijAZU854KREiaA"
+       }
+      ],
+      "album": {
+       "name": "Metamorphosis",
+       "id": "MPREb_n5Lbp8ptNw6"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     }
+    ]
+   }
+  },
+  "UCEPMVbUzImPl4p8k4LkGevA": {
+   "name": "Queen",
+   "songs": {
+    "results": [
+     {
+      "title": "Bohemian Rhapsody",
+      "videoId": "BSTsnWoslP4",
+      "artists": [
+       {
+        "name": "Queen",
+        "id": "UCEPMVbUzImPl4p8k4LkGevA"
+       }
+      ],
+      "album": {
+       "name": "A Night At The Opera",
+       "id": "MPREb_eEpQf8QskKl"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Another One Bites The Dust",
+      "videoId": "b72gdhV_rXM",
+      "artists": [
+       {
+        "name": "Queen",
+        "id": "UCEPMVbUzImPl4p8k4LkGevA"
+       }
+      ],
+      "album": {
+       "name": "The Game (Deluxe Edition)",
+       "id": "MPREb_g4L4V2cNSvD"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "I Want to Break Free",
+      "videoId": "jAJOtR8IJZs",
+      "artists": [
+       {
+        "name": "Queen",
+        "id": "UCEPMVbUzImPl4p8k4LkGevA"
+       }
+      ],
+      "album": {
+       "name": "The Works (Deluxe Edition)",
+       "id": "MPREb_VYpjBA4fiJv"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     }
+    ]
+   }
+  },
+  "UC1zsfp3OD8qWQ0HfLbz2TXg": {
+   "name": "Frank Sinatra",
+   "songs": {
+    "results": [
+     {
+      "title": "Have Yourself A Merry Little Christmas (Remastered 1999)",
+      "videoId": "pvA7-EjaSPI",
+      "artists": [
+       {
+        "name": "Frank Sinatra",
+        "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+       }
+      ],
+      "album": {
+       "name": "A Jolly Christmas From Frank Sinatra",
+       "id": "MPREb_ogPxqKs8VGj"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Jingle Bells (Remastered 1999)",
+      "videoId": "8aW5n_dV8VY",
+      "artists": [
+       {
+        "name": "Frank Sinatra",
+        "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+       }
+      ],
+      "album": {
+       "name": "A Jolly Christmas From Frank Sinatra",
+       "id": "MPREb_ogPxqKs8VGj"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "My Way",
+      "videoId": "srUdBPRpScQ",
+      "artists": [
+       {
+        "name": "Frank Sinatra",
+        "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+       }
+      ],
+      "album": {
+       "name": "Ultimate Sinatra",
+       "id": "MPREb_CgBXav9yEMK"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     }
+    ]
+   }
+  },
+  "UCpxkPZ0D8PDeUE8Z7dz7mAg": {
+   "name": "Secret Agent Bill",
+   "songs": {
+    "results": [
+     {
+      "title": "Outside",
+      "videoId": "ovtjIQ34acs",
+      "artists": [
+       {
+        "name": "Secret Agent Bill",
+        "id": "UCpxkPZ0D8PDeUE8Z7dz7mAg"
+       }
+      ],
+      "album": {
+       "name": "Secret Agent Bill",
+       "id": "MPREb_ypUfBrId2Ty"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Invincibility",
+      "videoId": "hwV23Dh_T30",
+      "artists": [
+       {
+        "name": "Secret Agent Bill",
+        "id": "UCpxkPZ0D8PDeUE8Z7dz7mAg"
+       }
+      ],
+      "album": {
+       "name": "Secret Agent Bill",
+       "id": "MPREb_ypUfBrId2Ty"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     },
+     {
+      "title": "Maggot Brain",
+      "videoId": "nym-hx0QDao",
+      "artists": [
+       {
+        "name": "Secret Agent Bill",
+        "id": "UCpxkPZ0D8PDeUE8Z7dz7mAg"
+       }
+      ],
+      "album": {
+       "name": "Secret Agent Bill Live at Double Door 09/22/2004",
+       "id": "MPREb_2GhagZ4oZRf"
+      },
+      "videoType": "MUSIC_VIDEO_TYPE_ATV",
+      "isExplicit": false
+     }
+    ]
+   }
+  }
+ },
+ "get_album": {
+  "MPREb_ycof0av1SIU": {
+   "title": "ZZ Top's Greatest Hits",
+   "artists": [
+    {
+     "name": "ZZ Top",
+     "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+    }
+   ],
+   "audioPlaylistId": "OLAK5uy_nXZi-j3Jou0TphM6dDGMpcjjXwvCktqDc",
+   "year": "1992",
+   "tracks": [
+    {
+     "title": "Gimme All Your Lovin'",
+     "videoId": "Ae829mFAGGE",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": "ZZ Top's Greatest Hits",
+     "duration": "4:00",
+     "duration_seconds": 240,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    },
+    {
+     "title": "Sharp Dressed Man",
+     "videoId": "7wRHBLwpASw",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": "ZZ Top's Greatest Hits",
+     "duration": "4:11",
+     "duration_seconds": 251,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    },
+    {
+     "title": "Rough Boy",
+     "videoId": "niIwN2XzI_o",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": "ZZ Top's Greatest Hits",
+     "duration": "4:48",
+     "duration_seconds": 288,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    }
+   ]
+  },
+  "MPREb_nHbCAGX6uUL": {
+   "title": "The Dark Side of the Moon",
+   "artists": [
+    {
+     "name": "Pink Floyd",
+     "id": "UCO6LS_5W7vqG9mALDNzSFug"
+    }
+   ],
+   "audioPlaylistId": "OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240",
+   "year": "1973",
+   "tracks": [
+    {
+     "title": "Speak to Me",
+     "videoId": "FEacDWPWfJU",
+     "artists": [
+      {
+       "name": "Pink Floyd",
+       "id": "UCO6LS_5W7vqG9mALDNzSFug"
+      }
+     ],
+     "album": "The Dark Side of the Moon",
+     "duration": "1:06",
+     "duration_seconds": 66,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": true
+    },
+    {
+     "title": "Breathe (In the Air)",
+     "videoId": "jcz0YxYl6Ac",
+     "artists": [
+      {
+       "name": "Pink Floyd",
+       "id": "UCO6LS_5W7vqG9mALDNzSFug"
+      }
+     ],
+     "album": "The Dark Side of the Moon",
+     "duration": "2:50",
+     "duration_seconds": 170,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    },
+    {
+     "title": "On the Run",
+     "videoId": "G0wOOlwXLgA",
+     "artists": [
+      {
+       "name": "Pink Floyd",
+       "id": "UCO6LS_5W7vqG9mALDNzSFug"
+      }
+     ],
+     "album": "The Dark Side of the Moon",
+     "duration": "3:46",
+     "duration_seconds": 226,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    }
+   ]
+  },
+  "MPREb_m2xZZHGzRl1": {
+   "title": "Bohemian Rhapsody (The Original Soundtrack)",
+   "artists": [
+    {
+     "name": "Queen",
+     "id": "UCEPMVbUzImPl4p8k4LkGevA"
+    }
+   ],
+   "audioPlaylistId": "OLAK5uy_lWf7F4fh37-ucCYD_pqHeZxnupVtKSAVU",
+   "year": "2018",
+   "tracks": [
+    {
+     "title": "20th Century Fox Fanfare",
+     "videoId": "R0KsY9uMPlw",
+     "artists": [
+      {
+       "name": "Queen",
+       "id": "UCEPMVbUzImPl4p8k4LkGevA"
+      }
+     ],
+     "album": "Bohemian Rhapsody (The Original Soundtrack)",
+     "duration": "0:26",
+     "duration_seconds": 26,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Somebody To Love",
+     "videoId": "kijpcUv-b8M",
+     "artists": [
+      {
+       "name": "Queen",
+       "id": "UCEPMVbUzImPl4p8k4LkGevA"
+      }
+     ],
+     "album": "Bohemian Rhapsody (The Original Soundtrack)",
+     "duration": "4:56",
+     "duration_seconds": 296,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    },
+    {
+     "title": "Doing All Right (...Revisited)",
+     "videoId": "dKs67Ank1Kw",
+     "artists": [
+      {
+       "name": "Smile",
+       "id": "UCaond1USzQzHwgkRBXvL16A"
+      }
+     ],
+     "album": "Bohemian Rhapsody (The Original Soundtrack)",
+     "duration": "3:17",
+     "duration_seconds": 197,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    }
+   ]
+  },
+  "MPREb_opHDfG4KhrG": {
+   "title": "Best of Frank Sinatra",
+   "artists": [
+    {
+     "name": "Frank Sinatra",
+     "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+    }
+   ],
+   "audioPlaylistId": "OLAK5uy_lmw1R93YWmBltjP8gZcn26zFNw7_tDrwE",
+   "year": "2014",
+   "tracks": [
+    {
+     "title": "I've Got You Under My Skin",
+     "videoId": "SZGn5YEJxiM",
+     "artists": [
+      {
+       "name": "Frank Sinatra",
+       "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+      }
+     ],
+     "album": "Best of Frank Sinatra",
+     "duration": "3:44",
+     "duration_seconds": 224,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "The Lady Is a Tramp",
+     "videoId": "31F5VSyVLBE",
+     "artists": [
+      {
+       "name": "Frank Sinatra",
+       "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+      }
+     ],
+     "album": "Best of Frank Sinatra",
+     "duration": "3:17",
+     "duration_seconds": 197,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Chicago",
+     "videoId": "qLZb-fGc5CA",
+     "artists": [
+      {
+       "name": "Frank Sinatra",
+       "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+      }
+     ],
+     "album": "Best of Frank Sinatra",
+     "duration": "2:12",
+     "duration_seconds": 132,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    }
+   ]
+  },
+  "MPREb_5bpYorayngJ": {
+   "title": "Secret Agent",
+   "artists": [
+    {
+     "name": "Chick Corea",
+     "id": "UC7Syqiz3THx07IfHPlgroRA"
+    }
+   ],
+   "audioPlaylistId": "OLAK5uy_m-PIcGbFDwtFe3Ufi7FMn3B7-2_KgT_2E",
+   "year": "1978",
+   "tracks": [
+    {
+     "title": "The Golden Dawn",
+     "videoId": "JIBNxYJXPiI",
+     "artists": [
+      {
+       "name": "Chick Corea",
+       "id": "UC7Syqiz3THx07IfHPlgroRA"
+      }
+     ],
+     "album": "Secret Agent",
+     "duration": "3:43",
+     "duration_seconds": 223,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Slinky",
+     "videoId": "jROugUIaIIc",
+     "artists": [
+      {
+       "name": "Chick Corea",
+       "id": "UC7Syqiz3THx07IfHPlgroRA"
+      }
+     ],
+     "album": "Secret Agent",
+     "duration": "5:47",
+     "duration_seconds": 347,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Mirage",
+     "videoId": "GDgGXImwzO8",
+     "artists": [
+      {
+       "name": "Chick Corea",
+       "id": "UC7Syqiz3THx07IfHPlgroRA"
+      }
+     ],
+     "album": "Secret Agent",
+     "duration": "2:11",
+     "duration_seconds": 131,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    }
+   ]
+  }
+ },
+ "get_playlist": {
+  "VLPLeAXIuSf7FVw": {
+   "title": "ZZ T.O.P. ON THE BEST 👌 OF THE BEST 👌 👍 😍 🥰 ☺️ 💖",
+   "year": "2026",
+   "tracks": [
+    {
+     "title": "Sharp Dressed Man (2008 Remaster)",
+     "videoId": "PAyOcwZggnA",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": {
+      "name": "Eliminator",
+      "id": "MPREb_EcyTH81gWsU"
+     },
+     "duration": "4:19",
+     "duration_seconds": 259,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "La Grange (2005 Remaster)",
+     "videoId": "bSt4myecN_c",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": {
+      "name": "Tres Hombres (Expanded 2006 Remaster)",
+      "id": "MPREb_LIT4m1rWhhF"
+     },
+     "duration": "3:51",
+     "duration_seconds": 231,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Tush (2006 Remaster)",
+     "videoId": "WzU3iR3Wrog",
+     "artists": [
+      {
+       "name": "ZZ Top",
+       "id": "UC_Us2Zqt4ovGtdXKmws60mw"
+      }
+     ],
+     "album": {
+      "name": "Fandango! (Expanded 2006 Remaster)",
+      "id": "MPREb_IuFBNKuhYjh"
+     },
+     "duration": "2:14",
+     "duration_seconds": 134,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    }
+   ]
+  },
+  "VLPLetK4t_RHz7SRc_vw0hFUIm3vCAJGno06": {
+   "title": "The Dark Side of The Moon 8D",
+   "year": "2020",
+   "tracks": [
+    {
+     "title": "Pink Floyd - Breathe (In The Air) (BINAURAL SURROUND)",
+     "videoId": "WfoGT54Ptz4",
+     "artists": [
+      {
+       "name": "Binaural Surround",
+       "id": "UCayFt3qQH-WqZzPxF1A55sg"
+      }
+     ],
+     "album": null,
+     "duration": "2:51",
+     "duration_seconds": 171,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    },
+    {
+     "title": "Pink Floyd - On The Run (BINAURAL SURROUND)",
+     "videoId": "a4aKcrcTjt0",
+     "artists": [
+      {
+       "name": "Binaural Surround",
+       "id": "UCayFt3qQH-WqZzPxF1A55sg"
+      }
+     ],
+     "album": null,
+     "duration": "3:50",
+     "duration_seconds": 230,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    },
+    {
+     "title": "Pink Floyd - Time (BINAURAL SURROUND)",
+     "videoId": "kwvpMsSp_Lg",
+     "artists": [
+      {
+       "name": "Binaural Surround",
+       "id": "UCayFt3qQH-WqZzPxF1A55sg"
+      }
+     ],
+     "album": null,
+     "duration": "6:51",
+     "duration_seconds": 411,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    }
+   ]
+  },
+  "VLPLdexVcr4nAB5pAead1PwAaUXDJXWpZMCV": {
+   "title": "Queen bohemian rhapsody Vídeo oficial",
+   "year": "2025",
+   "tracks": [
+    {
+     "title": "Bohemian Rhapsody",
+     "videoId": "fJ9rUzIMcZQ",
+     "artists": [
+      {
+       "name": "Queen",
+       "id": "UCEPMVbUzImPl4p8k4LkGevA"
+      }
+     ],
+     "album": null,
+     "duration": "6:00",
+     "duration_seconds": 360,
+     "videoType": "MUSIC_VIDEO_TYPE_OMV",
+     "isExplicit": false
+    },
+    {
+     "title": "Queen- Bohemian Rhapsody (Subtitulado Esp.+ Lyrics) Oficial",
+     "videoId": null,
+     "artists": [
+      {
+       "name": "MASmusik100",
+       "id": null
+      }
+     ],
+     "album": null,
+     "duration": "6:11",
+     "duration_seconds": 371,
+     "videoType": null,
+     "isExplicit": false
+    },
+    {
+     "title": "Bohemian Rhapsody - Queen [Subtitulos Español][Traducido]",
+     "videoId": "-2VPKWwl5Rw",
+     "artists": [
+      {
+       "name": "Pablo Moscato",
+       "id": "UCxob3whFaYgu_7FcMEd5XvQ"
+      }
+     ],
+     "album": null,
+     "duration": "5:26",
+     "duration_seconds": 326,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    }
+   ]
+  },
+  "VLPLr60eSXgY4_D6ok6qz6ygpyr-VsmgEQIM": {
+   "title": "Frank Sinatra (Greatest Hits)",
+   "year": "2026",
+   "tracks": [
+    {
+     "title": "Fly Me To The Moon (2008 Remastered) (feat. Count Basie And His Orchestra)",
+     "videoId": "ZEcqHA7dbwM",
+     "artists": [
+      {
+       "name": "Frank Sinatra",
+       "id": "UC1zsfp3OD8qWQ0HfLbz2TXg"
+      }
+     ],
+     "album": {
+      "name": "Nothing But The Best (2008 Remastered)",
+      "id": "MPREb_5tfZLfoluiN"
+     },
+     "duration": "2:28",
+     "duration_seconds": 148,
+     "videoType": "MUSIC_VIDEO_TYPE_ATV",
+     "isExplicit": false
+    },
+    {
+     "title": "Frank Sinatra-Killing me softly",
+     "videoId": "8tbP3f3i03E",
+     "artists": [
+      {
+       "name": "Franek Golan",
+       "id": "UCIswXbK46rJ7r6HjV1IbfqQ"
+      }
+     ],
+     "album": null,
+     "duration": "4:34",
+     "duration_seconds": 274,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    },
+    {
+     "title": "Frank Sinatra - Come Fly With Me",
+     "videoId": "HmQq6yLe2ww",
+     "artists": [
+      {
+       "name": "Dan",
+       "id": "UC-iRvUdKvyeqsTUr5FTP_Zw"
+      }
+     ],
+     "album": null,
+     "duration": "3:19",
+     "duration_seconds": 199,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    }
+   ]
+  },
+  "VLPLVe11HPR5F0mE_VmU-CI4kgB9RMpY2tTC": {
+   "title": "Secret Agent Clank Music",
+   "year": "2013",
+   "tracks": [
+    {
+     "title": "Secret Agent Clank Music - Boltaire (Boltaire Museum)",
+     "videoId": "3p56f-HmpvQ",
+     "artists": [
+      {
+       "name": "LombaxWhisperer",
+       "id": "UCejsXNlPFOVQXNm03yuhMcQ"
+      }
+     ],
+     "album": null,
+     "duration": "8:31",
+     "duration_seconds": 511,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    },
+    {
+     "title": "Secret Agent Clank Music - Prison Planet",
+     "videoId": "pRGxF3MuCok",
+     "artists": [
+      {
+       "name": "LombaxWhisperer",
+       "id": "UCejsXNlPFOVQXNm03yuhMcQ"
+      }
+     ],
+     "album": null,
+     "duration": "21:15",
+     "duration_seconds": 1275,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    },
+    {
+     "title": "Secret Agent Clank Music - Asyanica (Skyline Rooftops)",
+     "videoId": "1k52DNobZ_E",
+     "artists": [
+      {
+       "name": "LombaxWhisperer",
+       "id": "UCejsXNlPFOVQXNm03yuhMcQ"
+      }
+     ],
+     "album": null,
+     "duration": "12:28",
+     "duration_seconds": 748,
+     "videoType": "MUSIC_VIDEO_TYPE_UGC",
+     "isExplicit": false
+    }
+   ]
+  }
+ }
+}
