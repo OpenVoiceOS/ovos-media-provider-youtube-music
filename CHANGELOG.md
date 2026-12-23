@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.1a6](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a6) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a5...0.0.1a6)
+
+**Closed issues:**
+
+- CI installs dependencies from git branches [\#5](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/issues/5)
+
+**Merged pull requests:**
+
+- fix: raise the dependency floors to releases that work [\#7](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/pull/7) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a5](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/tree/0.0.1a5) (2026-12-07)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-media-provider-youtube-music/compare/0.0.1a4...0.0.1a5)
