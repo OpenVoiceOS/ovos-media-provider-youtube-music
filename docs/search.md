@@ -91,8 +91,13 @@ duplicates, so one track can occur two or more times.
 ## Failures
 
 When one of the five searches fails, the provider writes the error to the log. It
-returns the results of the other searches. When it cannot convert one track, it writes
-the error to the log and omits that track.
+returns the results of the other searches.
+
+When the request for the tracks of a collection fails, that collection adds no results.
+`tutubo` hides most of these errors, so the log can have no line for them.
+
+When the provider cannot convert one track, it writes the error to the log and omits
+that track.
 
 ---
 

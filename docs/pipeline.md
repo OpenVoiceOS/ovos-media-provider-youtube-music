@@ -42,16 +42,23 @@ The provider declares these media types of
 | `MUSIC_VIDEO` |
 
 The pipeline asks the provider about music requests and about requests with no media
-type. It does not ask the provider about radio, podcast, movie or other requests.
+type. When another installed provider or skill serves radio, podcasts or movies, the
+pipeline does not ask this provider about those requests.
+
+When no installed provider or skill serves the type, the pipeline handles a play request
+that has a name, such as the name of a station, as a request with no media type. It then
+asks this provider.
 
 A request that names only a media type, such as "play some music", has no title. The
 provider returns no result for it.
 
 ## Ranking
 
-The pipeline multiplies `match_confidence` by 100. It removes each result below its
-`min_score`. It keeps the first 50 results of one provider. It stops the wait for a
-provider after `max_timeout` seconds, 15 by default.
+The pipeline keeps the first 50 results of each provider, in the order that the provider
+returns them. It multiplies `match_confidence` by 100. Then it removes each result below
+its `min_score`, 50 by default.
+
+The pipeline stops the wait for a provider after `max_timeout` seconds, 15 by default.
 
 ## Playback
 
