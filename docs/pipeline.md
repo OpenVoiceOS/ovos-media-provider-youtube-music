@@ -74,8 +74,8 @@ extractor for YouTube addresses.
 
 Its releases from 0.0.3 require `tutubo` below 3.0.0.
 This package requires `tutubo` 4.3.1a1 or higher. Thus these releases do not install
-in the same Python environment as this package. The issue
-[ovos-ocp-youtube-plugin#23](https://github.com/OpenVoiceOS/ovos-ocp-youtube-plugin/pull/23) tracks this limit.
+in the same Python environment as this package. The pull request
+[ovos-ocp-youtube-plugin#23](https://github.com/OpenVoiceOS/ovos-ocp-youtube-plugin/pull/23) changes this requirement.
 
 A result with the YouTube Music video type `OMV` or `UGC` has the media type
 `MUSIC_VIDEO`. The pipeline gives such a result the video playback type.
